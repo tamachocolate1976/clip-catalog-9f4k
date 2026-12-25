@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><title>แคตตาล็อกแบบคลิป</title>
+<meta name="claude:search" content="แคตตาล็อกแบบคลิปทั้งหมดของสกิล clip-studio พร้อมคลิปตัวอย่างกดเล่นได้ เลือกกรองตามงานที่จะทำ ดูว่าแต่ละแบบเหมาะกับอะไร เสียค่าใช้จ่ายไหม พร้อมใช้แค่ไหน แล้วคัดลอกคำสั่งไปใช้ หน้าโทนเขียวเหลืองสดใส มีภาพตัวอย่างเรียงเป็นการ์ด">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@600;800&family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf3,#0d1f18);--ink:light-dark(#17322a,#eefaf3);--card:light-dark(#ffffff,#163127);--soft:light-dark(#52695f,#a9c7b9);--line:light-dark(#d6e8dd,#2a4a3d);--g:light-dark(#0b8a55,#3fdb96);--ok:light-dark(#0b7a4b,#1f9c66);--mid:light-dark(#a85a00,#b86a10);--no:light-dark(#b3261e,#c43c33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Thai",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kanit,sans-serif;font-weight:800;margin:0;line-height:1.2}
+.band{padding-inline:max(16px,4vw)}.in{max-width:1240px;margin:auto}
+button{font:600 16px "IBM Plex Sans Thai",sans-serif;cursor:pointer}:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:#0b8a55;color:#fff;padding-block:28px 0;overflow:hidden}header h1{font-size:clamp(34px,7vw,56px)}header p{margin:8px 0 18px;max-width:38em;font-size:17px}
+header b{color:#ffe95c}.wall{display:flex;gap:10px;margin-inline:-10px;height:clamp(200px,36vw,330px);align-items:flex-end}
+.wall img{height:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px 14px 0 0;flex:1 0 auto}.wall img:nth-child(even){height:88%}
+</style>
+<header class="band"><div class="in"><h1>แคตตาล็อกแบบคลิป</h1><p>มี <b>21 แบบ</b> กดภาพเพื่อดูคลิปตัวอย่าง ชอบแบบไหนกด “คัดลอกคำสั่ง” ไปวางในแชตได้เลย</p>
+<div class="wall" aria-hidden="true"><img src="v/02-khor.jpg" alt=""><img src="v/14-tho3.jpg" alt=""><img src="v/10-yor.jpg" alt=""><img src="v/13-tho2.jpg" alt=""><img src="v/11-dor.jpg" alt=""><img src="v/19-clay.jpg" alt=""><img src="v/01-kor.jpg" alt=""><img src="v/18-story.jpg" alt=""></div></div></header>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}nav .in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink)}nav button[aria-pressed=true]{background:#ffd42a;border-color:#ffd42a;color:#2b2300}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 14px;font-size:15px;color:var(--soft)}.tag{display:inline-block;border-radius:99px;padding:1px 12px;color:#fff;font-weight:700;font-size:14px}.ok{background:var(--ok)}.mid{background:var(--mid)}.no{background:var(--no)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:18px}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:42% minmax(0,1fr)}
+.v{position:relative;background:#0c1a14;aspect-ratio:9/16;border:0;padding:0;width:100%;display:block;overflow:hidden}.v img,.v video{width:100%;height:100%;object-fit:cover;display:block}.v video{object-fit:contain}
+.play{position:absolute;inset:auto auto 10px 10px;background:#ffd42a;color:#2b2300;border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px}.none{display:grid;place-items:center;text-align:center;color:#d5e8de;padding:14px;font-size:15px}
+.t{padding:14px 14px 16px;display:flex;flex-direction:column;gap:7px;align-items:flex-start}.t h3{font-size:20px}.t p{margin:0;font-size:15px;line-height:1.5}.t p b{color:var(--g)}
+.copy{margin-top:auto;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#0b8a55;color:#fff;font-size:15px}
+</style>
+<nav class="band" aria-label="เลือกตามงาน"><div class="in" id="nav"></div></nav>
+<main class="band"><div class="in">
+<div class="key"><span><span class="tag ok">พร้อมใช้</span> เคยทำเต็มเรื่องแล้ว</span><span><span class="tag mid">มีแค่ทดลอง</span> ต้องทำช็อตลองให้ดูก่อน</span><span><span class="tag no">ยังไม่มีตัวอย่าง</span> ยังไม่เคยทำเอง</span></div>
+<div id="list"></div></div></main>
+<style>
+.tip{margin-top:44px;background:#ffd42a;color:#2b2300;padding-block:32px}.tip h2,.more h2{font-size:clamp(25px,4vw,34px);margin-bottom:14px}.tip dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px}.tip dl div{border-top:2px solid #2b2300;padding-top:8px}.tip dt{font-weight:700}.tip dd{margin:0;font-size:18px}
+.more{padding-block:36px 48px}.mg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:start}.mg .v{aspect-ratio:640/1080;border-radius:16px;max-width:380px}.more ul{list-style:none;margin:0;padding:0}.more li{padding:10px 0;border-top:1px solid var(--line)}.more li b{display:block}.more li span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.mg{grid-template-columns:minmax(0,1fr)}}footer{padding-block:20px 40px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+</style>
+<section class="tip band"><div class="in"><h2>ไม่แน่ใจ เลือกตามนี้</h2><dl>
+<div><dt>อยากได้เร็วและถูก</dt><dd>แบบ ค หรือ แบบ ง</dd></div><div><dt>เรื่องซึ้ง ครอบครัว</dt><dd>แบบ ฑ</dd></div><div><dt>เก็บเงินระยะยาว ยอดสะสม</dt><dd>แบบ ฒ</dd></div><div><dt>เล่าเหตุการณ์ลูกค้าจริง</dt><dd>แบบ ญ</dd></div><div><dt>ตื่นเต้น มีเกม มีรางวัล</dt><dd>แบบ ข</dd></div><div><dt>ขำ ๆ ให้แท็กเพื่อน</dt><dd>แบบ ฎ</dd></div></dl></div></section>
+<section class="more band"><div class="in"><h2>แบบเสริม ใช้เป็นช็อตเปิดหรือช็อตแทรก</h2><div class="mg"><div id="extra"></div><ul id="ex"></ul></div></div></section>
+<footer class="band"><div class="in">คลิปตัวอย่างใช้ดูภายในทีมเท่านั้น ห้ามส่งต่อ ตัดมาสั้น ๆ และลดขนาดให้เปิดบนมือถือได้ ข้อมูล ณ 25 ธ.ค. 2569 จาก clip-studio</div></footer>
+<script>{
+// s: ok พร้อมใช้ | mid ทดลอง | no ไม่มีตัวอย่าง ; g: หมวด (sell ขาย, love ซึ้ง, fun สนุก, num ตัวเลข, fast เร็ว)
+const D=[
+{k:'แบบ ก',n:'วิดีโอ AI',f:'01-kor',s:'mid',look:'ฉากและคนขยับจริงเหมือนหนัง สร้างด้วย AI',use:'อยากได้ภาพสมจริงที่สุด',cost:'ใช้เครดิตสูง ถามก่อนทุกครั้ง',st:'มี 1 ช็อต 6 วินาที',g:'sell'},
+{k:'แบบ ข',n:'ภาพ AI ทำให้ขยับ / เกมโชว์',f:'02-khor',s:'ok',look:'ภาพสวยจาก ChatGPT ตัวละครพูดได้ เวทีเกมโชว์',use:'แคมเปญ เกม รางวัล อธิบายขั้นตอน',cost:'ภาพใช้โควตา ChatGPT + ค่าเสียง',st:'เต็มเรื่อง 1:26 นาที',g:'sell fun num'},
+{k:'แบบ ค',n:'ตัวการ์ตูน + การ์ดขั้นตอน',f:'03-khor2',s:'mid',look:'ตัวการ์ตูนยืนอธิบาย มีการ์ดข้อความ',use:'สอนงานทีมแบบเร็ว ๆ',cost:'ถูกที่สุด',st:'คลิปทดสอบ 9 วินาที หน้าตาใกล้เคียง',g:'fast'},
+{k:'แบบ ง',n:'ตัวหนังสือขยับ',f:'04-ngor',s:'ok',look:'ตัวหนังสือ ตัวเลข ขยับตามเพลง ไม่มีตัวละคร',use:'ประกาศแคมเปญ สรุปยอด',cost:'ไม่เสียค่าภาพ',st:'เต็มเรื่อง 16 วินาที',g:'num fast sell'},
+{k:'แบบ จ',n:'โฆษณาภาพแบน',s:'no',look:'ภาพเส้นสะอาด ใช้สีแบรนด์ 2–3 สี',use:'เปิดตัวแบบประกัน เล่าปัญหาแล้วบอกทางแก้',cost:'ไม่เสียค่าภาพ',st:'มีวิธีทำแล้ว ยังไม่มีคลิปของเรา',g:'sell'},
+{k:'แบบ ฉ',n:'มาสคอตเล่าเรื่อง',s:'no',look:'มาสคอตตัวเดียวแบบสติกเกอร์ ป้ายเด้ง',use:'ซีรีส์ความรู้เป็นตอน ๆ',cost:'ไม่เสียค่าภาพ',st:'มีวิธีทำแล้ว ยังไม่มีคลิปของเรา',g:'fun fast'},
+{k:'แบบ ช',n:'คอมิก 2.5D',f:'07-chor',s:'mid',look:'ภาพคอมิกแยกชั้น กล้องเคลื่อน ปากไม่ขยับ',use:'เรื่องดราม่า ชีวิตจริง',cost:'ภาพ AI ราว 20 รูป',st:'คลิปทดสอบ 3 วินาที',g:'love'},
+{k:'แบบ ซ',n:'โค้ดล้วน จังหวะไว',f:'08-sor',s:'mid',look:'ตัวการ์ตูนกับของ 3 มิติ สีสด ตัดไว',use:'แคมเปญที่ต้องการความไว',cost:'ไม่เสียค่าภาพ',st:'คลิปทดสอบ 3 วินาที',g:'sell num fast'},
+{k:'แบบ ฌ',n:'ฉากโมเดลจิ๋ว 3D',f:'09-chor2',s:'mid',look:'ห้องจำลองเหมือนของเล่น กล้องบินเข้าฉาก',use:'เรื่องที่เกิดในร้าน สาขา ออฟฟิศ',cost:'ไม่เสียค่าภาพ',st:'คลิปทดสอบ 5 วินาที',g:'love'},
+{k:'แบบ ญ',n:'ภาพวาดเล่นละคร',f:'10-yor',s:'mid',look:'ภาพวาดแบบหนังการ์ตูน เห็นเหตุการณ์ทุกประโยค',use:'เล่าเรื่องลูกค้า ขายแบบอบอุ่น',cost:'ภาพ ChatGPT 40–45 รูปต่อนาที',st:'ฉากทดสอบผ่านแล้ว เต็มเรื่อง 58 วินาทีทำแล้ว รอพี่บอกว่าผ่าน',g:'sell love'},
+{k:'แบบ ฎ',n:'ทฤษฎีกวน ๆ ตุ๊กตาผ้า',f:'11-dor',s:'mid',look:'ตุ๊กตาผ้าหน้านิ่ง เล่าเรื่องบ้าน ๆ เป็นวิชาการ',use:'มุกออฟฟิศ มุกการขาย ให้แท็กเพื่อน',cost:'ไม่เสียเลย เสียงพูดอัดเอง',st:'ตัวอย่างเต็มเรื่อง 48 วินาที ยังไม่มีเสียงพูด',g:'fun'},
+{k:'แบบ ฐ',n:'ตุ๊กตาไวนิลเงา',f:'12-tho',img:1,s:'mid',look:'ตุ๊กตา 3 มิติผิวเงา ฉากไทยสีสด',use:'ภาพปก โปสเตอร์ ภาพประกอบ',cost:'ไม่เสียค่าภาพ',st:'ทำได้แค่ภาพนิ่ง ถ้าจะให้ขยับใช้แบบ ฑ',g:'love'},
+{k:'แบบ ฑ',n:'หนังสั้นตุ๊กตา',f:'13-tho2',s:'mid',look:'ตุ๊กตา 3 มิติขยับจริง ผมปลิว ผ้าพลิ้ว',use:'เรื่องครอบครัว ความผูกพัน',cost:'ไม่เสียค่าภาพ แต่ใช้เวลาทำนาน',st:'คลิปลอง 5 วินาที ยังไม่มีเสียงพูด',g:'love sell'},
+{k:'แบบ ฒ',n:'เดินทางข้ามโลก',f:'14-tho3',s:'mid',look:'ตัวเอกปั่นจักรยานผ่านหลายโลก ตัวเลขวิ่ง',use:'เก็บเงินระยะยาว ยอดสะสม เส้นทางทีม',cost:'ไม่เสียค่าภาพ',st:'คลิปลอง 5 วินาที',g:'num sell fun'},
+{k:'การ์ตูนสั้น',n:'การ์ตูนสั้นด้วยโค้ด',f:'15-cartoon',s:'mid',look:'ตัวการ์ตูนคุยกันหน้าเคาน์เตอร์',use:'บทสนทนาสั้น ๆ พนักงานกับลูกค้า',cost:'ไม่เสียค่าภาพ',st:'คลิปทดสอบ 5 วินาที',g:'sell fast'},
+{k:'สตูดิโอ 2.5D',n:'ปรึกษาในสาขา',f:'16-studio',s:'ok',look:'พนักงานคุยข้ามโต๊ะ มีการ์ดข้อมูลตัวใหญ่',use:'อธิบายประกันแบบจริงใจ',cost:'ไม่เสียค่าภาพ + ค่าเสียง',st:'เต็มเรื่อง 58 วินาที',g:'sell num'},
+{k:'คลิปผสม V4',n:'คน AI พูด + การ์ดข้อมูล',f:'17-hybrid',s:'ok',look:'พิธีกร AI พูดปากตรง สลับการ์ดตัวเลข',use:'ชวนสมัคร อธิบายสิทธิประโยชน์',cost:'ใช้เครดิต AI เฉพาะช็อตที่คนพูด',st:'เต็มเรื่อง 1:04 นาที',g:'sell num'},
+{k:'Captog Story การ์ตูน',n:'ตัวละครประจำช่อง',f:'18-story',s:'ok',look:'พี่ต้นกับน้องกล้า ลายการ์ตูน ปากตาขยับ',use:'ซีรีส์เล่าแคมเปญเป็นตอน',cost:'ภาพใช้โควตา + ค่าเสียง',st:'เต็มเรื่อง 3 นาที เป็นมาตรฐานที่พี่ให้ผ่าน',g:'sell fun num'},
+{k:'Captog Story ดินปั้น',n:'ตัวละครแบบดินปั้น',f:'19-clay',s:'ok',look:'ตัวละครช่องแบบดินปั้น 3 มิติ',use:'เกมโชว์ แคมเปญที่อยากให้ดูแพง',cost:'ภาพใช้โควตา + ค่าเสียง',st:'เต็มเรื่อง 1:26 นาที',g:'sell fun num'},
+{k:'Captog Dailies',n:'ข่าวสั้นรายวัน',f:'20-dailies',s:'ok',look:'พื้นดำ ตัวหนังสือสด มาสคอตมุมจอ',use:'อัปเดตกติกา ข่าว ทิปสั้น ๆ',cost:'ไม่เสียค่าภาพ + ค่าเสียง',st:'เต็มเรื่อง 53 วินาที',g:'num fast'},
+{k:'ศึกเขต NE',n:'แข่งยอดระหว่างเขต',s:'ok',none:'มีคลิปแล้ว แต่ไม่ใส่ในหน้านี้ เพราะเห็นหน้าคนจริงในทีม',look:'รูปผู้จัดการภาคและเขต ใส่ชุดทางการ',use:'ปลุกใจ แข่งยอด NE1 NE2 NE3',cost:'ภาพใช้โควตา ChatGPT',st:'ทำเต็มเรื่องแล้ว ดูได้ในคอม',g:'num fun'}];
+const F=[['','ทั้งหมด'],['sell','ขายของ แคมเปญ'],['love','เรื่องซึ้ง'],['fun','สนุก ขำ เกม'],['num','โชว์ตัวเลข'],['fast','ทำเร็ว'],['ok','พร้อมใช้เลย']],S={ok:'พร้อมใช้',mid:'มีแค่ทดลอง',no:'ยังไม่มีตัวอย่าง'};
+const $=i=>document.getElementById(i),vid=(f,a)=>`<button class="v" data-f="${f}" aria-label="เล่นคลิป ${a}"><img src="v/${f}.jpg" alt="ตัวอย่าง ${a}" loading="lazy"><span class="play">เล่นคลิป</span></button>`;
+$('nav').innerHTML=F.map(([g,t],i)=>`<button data-g="${g}" aria-pressed="${!i}">${t}</button>`).join('');
+$('list').innerHTML=D.map((d,i)=>`<article data-g="${d.g} ${d.s}">${d.img?`<div class="v"><img src="v/${d.f}.jpg" alt="ตัวอย่าง ${d.k}" loading="lazy"><span class="play">ภาพนิ่ง</span></div>`:d.f?vid(d.f,d.k):`<div class="v none">${d.none||'ยังไม่มีคลิปที่เราทำเอง สั่งให้ทำช็อตลอง 3–5 วินาทีได้'}</div>`}<div class="t"><h3>${d.k}</h3><p><strong>${d.n}</strong></p><span class="tag ${d.s}">${S[d.s]}</span><p>${d.look}</p><p><b>เหมาะกับ</b> ${d.use}</p><p><b>ค่าใช้จ่าย</b> ${d.cost}</p><p><b>ตอนนี้</b> ${d.st}</p><button class="copy" data-c="${i}">คัดลอกคำสั่ง</button></div></article>`).join('');
+$('extra').innerHTML=vid('21-styles','สไตล์เสริม 12 จาก 39 แบบ');
+$('ex').innerHTML=[['39 สไตล์แอนิเมชัน','สีน้ำ ดินปั้น พับกระดาษ พิกเซล ตัวต่อ และอื่น ๆ ในคลิปนี้โชว์ 12 แบบ'],['ศิลปะเคลื่อนไหว 36 สไตล์','ภาพแนวศิลปะ ไวท์บอร์ด กราฟการเงิน'],['กราฟ แผนที่ ชิ้นส่วนแยก','กราฟพุ่ง เส้นทางบนแผนที่ แยกชิ้นสินค้า'],['การ์ตูนเสียดสี 2.5D','ตัดไว ประชดชีวิตออฟฟิศ ยังไม่มีตัวอย่าง'],['ภาพแนวเกม ตัวไม้ขีด ตัวอักษรล้วน','ใช้เป็นมุกหรือช็อตเปิด ส่วนใหญ่ยาวราว 4 วินาที'],['สอนใช้แอป รีวิวเว็บ','ซูมตามจุดที่กด ใช้กับเว็บหุ้นหรือระบบงาน'],['คลิป Captog Short','ไฮไลต์สั้นและคลิปขาย ยังไม่พบคลิปตัวอย่างในเครื่อง']].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+$('nav').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('article').forEach(a=>{const on=!b.dataset.g||a.dataset.g.split(' ').includes(b.dataset.g);a.style.display=on?'':'none';if(!on)a.querySelector('video')?.pause()})};
+document.onclick=async e=>{const v=e.target.closest('button.v');if(v){document.querySelectorAll('video').forEach(x=>x.pause());const d=document.createElement('div');d.className='v';const m=document.createElement('video');Object.assign(m,{src:`v/${v.dataset.f}.mp4`,poster:`v/${v.dataset.f}.jpg`,controls:true,playsInline:true,loop:true});d.append(m);v.replaceWith(d);m.onplay=()=>document.querySelectorAll('video').forEach(x=>x!==m&&x.pause());m.play().catch(()=>{});return}
+const c=e.target.closest('.copy');if(c){const t=`ทำคลิป ${D[c.dataset.c].k} (${D[c.dataset.c].n}) เรื่อง `;let ok=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);ok=true}}catch{}if(!ok){try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.append(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch{}}c.textContent=ok?'คัดลอกแล้ว':'พิมพ์ว่า: '+t;setTimeout(()=>c.textContent='คัดลอกคำสั่ง',2500)}};
+}</script></body></html>
