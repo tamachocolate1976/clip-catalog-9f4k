@@ -19,7 +19,7 @@ header{background:#0b8a55;color:#fff;padding-block:28px 0;overflow:hidden}header
 header b{color:#ffe95c}.wall{display:flex;gap:10px;margin-inline:-10px;height:clamp(200px,36vw,330px);align-items:flex-end}
 .wall img{height:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px 14px 0 0;flex:1 0 auto}.wall img:nth-child(even){height:88%}
 </style>
-<header class="band"><div class="in"><h1>แคตตาล็อกแบบคลิป</h1><p>มี <b>22 แบบ</b> กดภาพเพื่อดูคลิปตัวอย่าง ชอบแบบไหนกด “คัดลอกคำสั่ง” ไปวางในแชตได้เลย</p>
+<header class="band"><div class="in"><h1>แคตตาล็อกแบบคลิป</h1><p>มี <b>30 แบบ</b> กดภาพเพื่อดูคลิปตัวอย่าง ชอบแบบไหนกด “คัดลอกคำสั่ง” ไปวางในแชตได้เลย</p>
 <div class="wall" aria-hidden="true"><img src="v/02-khor.jpg" alt=""><img src="v/14-tho3.jpg" alt=""><img src="v/10-yor.jpg" alt=""><img src="v/13-tho2.jpg" alt=""><img src="v/11-dor.jpg" alt=""><img src="v/19-clay.jpg" alt=""><img src="v/01-kor.jpg" alt=""><img src="v/18-story.jpg" alt=""></div></div></header>
 <style>
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}nav .in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
@@ -46,7 +46,7 @@ article{background:var(--card);border:1px solid var(--line);border-radius:18px;o
 <section class="tip band"><div class="in"><h2>ไม่แน่ใจ เลือกตามนี้</h2><dl>
 <div><dt>อยากได้เร็วและถูก</dt><dd>แบบ ค หรือ แบบ ง</dd></div><div><dt>เรื่องซึ้ง ครอบครัว</dt><dd>แบบ ฑ</dd></div><div><dt>เก็บเงินระยะยาว ยอดสะสม</dt><dd>แบบ ฒ</dd></div><div><dt>ของเราดูแพงกว่าแต่ดีกว่า</dt><dd>แบบ ฌ สองร้าน</dd></div><div><dt>เล่าเหตุการณ์ลูกค้าจริง</dt><dd>แบบ ญ</dd></div><div><dt>ตื่นเต้น มีเกม มีรางวัล</dt><dd>แบบ ข</dd></div><div><dt>ขำ ๆ ให้แท็กเพื่อน</dt><dd>แบบ ฎ</dd></div></dl></div></section>
 <section class="more band"><div class="in"><h2>แบบเสริม ใช้เป็นช็อตเปิดหรือช็อตแทรก</h2><div class="mg"><div id="extra"></div><ul id="ex"></ul></div></div></section>
-<footer class="band"><div class="in">คลิปตัวอย่างใช้ดูภายในทีมเท่านั้น ห้ามส่งต่อ ตัดมาสั้น ๆ และลดขนาดให้เปิดบนมือถือได้ ข้อมูล ณ 26 ธ.ค. 2569 จาก clip-studio</div></footer>
+<footer class="band"><div class="in">คลิปตัวอย่างใช้ดูภายในทีมเท่านั้น ห้ามส่งต่อ ตัดมาสั้น ๆ และลดขนาดให้เปิดบนมือถือได้ ข้อมูล ณ 28 ธ.ค. 2569 จาก clip-studio</div></footer>
 <script>{
 // s: ok พร้อมใช้ | mid ทดลอง | no ไม่มีตัวอย่าง ; g: หมวด (sell ขาย, love ซึ้ง, fun สนุก, num ตัวเลข, fast เร็ว)
 const D=[
@@ -71,7 +71,15 @@ const D=[
 {k:'Captog Story การ์ตูน',n:'ตัวละครประจำช่อง',f:'18-story',s:'ok',look:'พี่ต้นกับน้องกล้า ลายการ์ตูน ปากตาขยับ',use:'ซีรีส์เล่าแคมเปญเป็นตอน',cost:'ภาพใช้โควตา + ค่าเสียง',st:'เต็มเรื่อง 3 นาที เป็นมาตรฐานที่พี่ให้ผ่าน',g:'sell fun num'},
 {k:'Captog Story ดินปั้น',n:'ตัวละครแบบดินปั้น',f:'19-clay',s:'ok',look:'ตัวละครช่องแบบดินปั้น 3 มิติ',use:'เกมโชว์ แคมเปญที่อยากให้ดูแพง',cost:'ภาพใช้โควตา + ค่าเสียง',st:'เต็มเรื่อง 1:26 นาที',g:'sell fun num'},
 {k:'Captog Dailies',n:'ข่าวสั้นรายวัน',f:'20-dailies',s:'ok',look:'พื้นดำ ตัวหนังสือสด มาสคอตมุมจอ',use:'อัปเดตกติกา ข่าว ทิปสั้น ๆ',cost:'ไม่เสียค่าภาพ + ค่าเสียง',st:'เต็มเรื่อง 53 วินาที',g:'num fast'},
-{k:'ศึกเขต NE',n:'แข่งยอดระหว่างเขต',f:'22-ne-zone',webF:'22-ne-zone-web',s:'ok',look:'รูปผู้จัดการภาคและเขต ใส่ชุดทางการ',use:'ปลุกใจ แข่งยอด NE1 NE2 NE3',cost:'ภาพใช้โควตา ChatGPT',st:'เต็มเรื่อง NE1–NE3 แล้ว (ตัวอย่าง NE3 · บนมือถือเบลอหน้าและชื่อ)',g:'num fun'}];
+{k:'ศึกเขต NE',n:'แข่งยอดระหว่างเขต',f:'22-ne-zone',webF:'22-ne-zone-web',s:'ok',look:'รูปผู้จัดการภาคและเขต ใส่ชุดทางการ',use:'ปลุกใจ แข่งยอด NE1 NE2 NE3',cost:'ภาพใช้โควตา ChatGPT',st:'เต็มเรื่อง NE1–NE3 แล้ว (ตัวอย่าง NE3 · บนมือถือเบลอหน้าและชื่อ)',g:'num fun'},
+{k:'OpenMontage',n:'สตูดิโอทำคลิป AI ครบวงจร',f:'24-openmontage',img:1,s:'no',look:'สตูดิโอหลายขั้นตอน มีด่านตรวจอนุมัติ เลือก Remotion หรือ HyperFrames ได้',use:'คลิปอธิบาย โฆษณา เทรลเลอร์ สารคดี ตัวละคร',cost:'ฟรี (เลือกต่อ API เสียเงินเพิ่มได้)',st:'ติดตั้งแล้ว ยังไม่มีคลิปตัวอย่างของเรา (ภาพนี้เป็นภาพแทนสไตล์)',g:'sell num'},
+{k:'OpenMotion',n:'แกะคลิปต้นแบบเป็นกราฟิกขยับ',f:'25-openmotion',img:1,s:'no',look:'โมชันกราฟิกสมัยใหม่ แกะคลิปอ้างอิงให้แก้สีและแบรนด์ต่อได้',use:'คลิปเปิดตัว โฆษณา กราฟิกตามต้นแบบ',cost:'ตามแพ็กเกจ OpenDesign/Cloud',st:'ติดตั้งแล้ว ต่อ Cloud MCP หรือแอปครั้งแรก (ภาพนี้เป็นภาพแทนสไตล์)',g:'sell num fast'},
+{k:'Blender Skills',n:'งาน 3 มิติ Blender ระดับมืออาชีพ',f:'26-blender-skills',img:1,s:'no',look:'ชุดคำสั่ง 28 สกิล คุม Blender ตั้งแต่ปั้น จัดไฟ กระดูก ขยับ จนถึงส่งออก',use:'งาน 3 มิติคุณภาพสูง ตัวละคร พร็อพ แอนิเมชัน',cost:'ไม่เสียค่าภาพ (ต้องติดตั้ง Blender)',st:'ติดตั้งสกิลแล้ว ยังไม่มีคลิปตัวอย่างของเรา (ภาพนี้เป็นภาพแทนสไตล์)',g:'love sell'},
+{k:'Agent Video Toolkit',n:'ทำคลิปงบประหยัดด้วยโมเดลเปิด',f:'27-agent-video-toolkit',img:1,s:'no',look:'ประกอบคลิปจากบรีฟ บท เสียง ดนตรี เดโมหน้าจอ ออกเป็น MP4',use:'คลิปอธิบาย เดโม อัปเดตสินค้า งบประหยัด',cost:'ฟรีหรือค่าโมเดลเปิดราคาถูกมาก',st:'ติดตั้งแล้ว ยังไม่มีคลิปตัวอย่างของเรา (ภาพนี้เป็นภาพแทนสไตล์)',g:'fast num sell'},
+{k:'Handdrawn Diary',n:'คลิปวาดมือสไตล์สมุดไดอารี่',f:'28-handdrawn-diary',img:1,s:'no',look:'ภาพวาดสีไม้/สีน้ำบนกระดาษครีม พลิกหน้ากระดาษ มี 75–297 สไตล์',use:'เล่าเรื่องอบอุ่น ไดอารี่ เรียงภาพประกอบเรื่อง',cost:'ฟรี (วาดภาพใหม่ใช้โควตา/เครดิตภาพ)',st:'ติดตั้งแล้ว ได้ภาพเงียบเติมเสียงแยก (ภาพนี้เป็นภาพแทนสไตล์)',g:'love fun'},
+{k:'Drama Skills',n:'ละครสั้นและคอมิกขยับแนวตั้ง',f:'29-drama-skills',img:1,s:'no',look:'ระบบ 12 ขั้นตอน ตั้งแต่แกะนิยาย บท ล็อกตัวละคร สตอรีบอร์ด ยันตัดต่อ',use:'ละครสั้นแนวตั้ง คอมิกขยับหลายตอน',cost:'ฟรีสำหรับบท/สตอรีบอร์ด (เจนภาพ/คลิปคิดตามจริง)',st:'ติดตั้งแล้ว ยังไม่มีคลิปตัวอย่างของเรา (ภาพนี้เป็นภาพแทนสไตล์)',g:'love sell'},
+{k:'Lottie Motion',n:'ลายเส้นไอคอนขยับไฟล์เล็กคมชัด',f:'30-text-to-lottie',img:1,s:'no',look:'เวกเตอร์ไอคอน โลโก้ ป้ายชื่อ กราฟ ขยับลื่นไฟล์เล็กคมชัด',use:'ลูกเล่นไอคอน โลโก้ กราฟ แปะบนคลิปหรือเว็บ',cost:'ไม่เสียค่าภาพ',st:'ติดตั้งแล้ว ยังไม่มีคลิปตัวอย่างของเรา (ภาพนี้เป็นภาพแทนสไตล์)',g:'fast num'},
+{k:'Video Edit',n:'ตัดต่อคลิปคนพูดจากมือถืออัตโนมัติ',f:'31-video-edit',img:1,s:'no',look:'เลือกเทคที่ดีที่สุด ตัดช่วงเงียบ ซูม ตัดพื้นหลัง ใส่ซับเป็น Reels',use:'คนพูดหน้ากล้องจากมือถือ ลง Reels/TikTok',cost:'ไม่เสียค่าภาพ',st:'ติดตั้งแล้ว (บน Windows ขั้นตัดพื้นหลังใช้ CPU ช้ากว่า Mac · ภาพแทนสไตล์)',g:'fast sell'}];
 const F=[['','ทั้งหมด'],['sell','ขายของ แคมเปญ'],['love','เรื่องซึ้ง'],['fun','สนุก ขำ เกม'],['num','โชว์ตัวเลข'],['fast','ทำเร็ว'],['ok','พร้อมใช้เลย']],S={ok:'พร้อมใช้',mid:'มีแค่ทดลอง',no:'ยังไม่มีตัวอย่าง'};
 const $=i=>document.getElementById(i),isLocal=location.protocol==='file:',vid=(f,a)=>`<button class="v" data-f="${f}" aria-label="เล่นคลิป ${a}"><img src="v/${f}.jpg" alt="ตัวอย่าง ${a}" loading="lazy"><span class="play">เล่นคลิป</span></button>`;
 $('nav').innerHTML=F.map(([g,t],i)=>`<button data-g="${g}" aria-pressed="${!i}">${t}</button>`).join('');
